@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@400;600;700&display=swap');
+
+:root {
+  --bg-0: #020617;
+  --bg-1: #030d1a;
+  --text-primary: #e2e8f0;
+  --text-soft: #b7c4d8;
+  --text-muted: #7b93b6;
+  --line: rgba(71, 85, 105, 0.45);
+  --elev-1: 0 18px 40px rgba(2, 6, 23, 0.65);
+  --elev-2: 0 16px 32px rgba(2, 6, 23, 0.55);
+  --font-display: 'Sora', 'Avenir Next', 'Futura', sans-serif;
+  --font-heading: 'Space Grotesk', 'Montserrat', sans-serif;
+  --font-body: 'Space Grotesk', 'Avenir Next', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 10% 15%, rgba(8, 47, 73, 0.28), transparent 45%),
+    radial-gradient(circle at 90% 80%, rgba(3, 105, 161, 0.22), transparent 45%),
+    linear-gradient(165deg, var(--bg-1), var(--bg-0));
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
